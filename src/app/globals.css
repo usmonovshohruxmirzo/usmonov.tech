@@ -1,42 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --gutter: clamp(1.1rem, 4vw, 2rem);
+  --section-space: clamp(3rem, 5.5vw, 4.5rem);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  min-height: 100dvh;
+  overflow-x: clip;
+  background-color: var(--nb-canvas);
+  color: var(--nb-fg);
+  letter-spacing: -0.008em;
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.site-footer {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 6rem;
+  }
+
+  .site-footer {
+    display: flex;
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
   }
 }
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
+.site-header {
+  display: none;
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.about-skills-tabs [role="tabpanel"] {
+  border-color: transparent !important;
+  background: transparent !important;
+  padding: 0 !important;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+@media (min-width: 640px) {
+  .site-navbar [class~="sm:inline-flex"] {
+    display: inline-flex !important;
+  }
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+@media (min-width: 768px) {
+  .site-header {
+    display: block;
+  }
+
+  .site-bottom-navbar {
+    display: none !important;
+  }
+
+  .site-navbar [class~="md:flex"] {
+    display: flex !important;
+  }
+
+  .site-navbar [class~="md:hidden"] {
+    display: none !important;
+  }
+
+  .site-navbar [class~="md:block"] {
+    display: block !important;
+  }
+
+  .site-navbar [class~="sm:flex"] {
+    display: flex !important;
+  }
+
+  .about-skills-tabs {
+    flex-direction: row !important;
+  }
+
+  .about-skills-tabs [role="tablist"] {
+    width: auto !important;
+    min-width: 12rem;
+    max-width: 20rem;
+    padding-bottom: 0 !important;
+    padding-right: 1rem;
+  }
+
+  .about-skills-tabs [role="tabpanel"] {
+    flex: 1 1 0%;
+  }
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-reduced-motion: no-preference) {
   html {
-    color-scheme: dark;
-  }
+      scroll-behavior: smooth;
+   }
 }
