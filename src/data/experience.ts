@@ -29,29 +29,44 @@ export const roles: Role[] = [
     company: "IT PARK Uzbekistan",
     title: "Full-Stack Software Engineer",
     period: "Oct 2023 - Feb 2025",
-    location: "Uzbekistan",
+    location: "Uzbekistan · Hybrid",
     summary:
-      "Built and shipped full-stack product features for one of Central Asia's largest IT ecosystems.",
+      "Worked across front-end and back-end development, building application features and contributing to software products.",
     highlights: [
-      "Delivered end-to-end features across React, Vue and ASP.NET services.",
-      "Worked with product and design to turn requirements into accessible interfaces.",
-      "Contributed to shared component libraries and internal engineering standards.",
+      "Developed full-stack features using C#, ASP.NET, React, and Vue.",
+      "Worked with relational databases, APIs, and application architecture.",
+      "Built desktop and web application functionality using modern development practices.",
     ],
-    tech: ["React", "Vue", "ASP.NET", "TypeScript", "SQL"],
+    tech: ["C#", "ASP.NET", "WinForms", "React", "Vue", "SQL"],
+  },
+  {
+    company: "IT PARK Uzbekistan",
+    title: "Front-End Engineer & Instructor",
+    period: "Dec 2021 - Feb 2025",
+    location: "Navoiy, Uzbekistan · On-site",
+    summary:
+      "Started my professional journey here, developing modern front-end applications while teaching and mentoring aspiring developers.",
+    highlights: [
+      "Developed and maintained responsive, accessible front-end applications using HTML5, CSS3, JavaScript, TypeScript, and React.",
+      "Contributed to UI component development and UX decisions, following modern web standards and best practices.",
+      "Taught Front-End Development courses, mentoring 100+ students in core web technologies.",
+      "Provided academic support, conducted code reviews, and guided students throughout their learning journey.",
+    ],
+    tech: ["JavaScript", "TypeScript", "React", "HTML5", "CSS3", "Git", "Teaching"],
   },
   {
     company: "EPAM Systems",
-    title: "JavaScript Developer",
+    title: "JavaScript Developer Intern",
     period: "Apr 2024 - Jun 2024",
     location: "Remote",
     summary:
-      "Contributed to enterprise JavaScript delivery in a globally distributed engineering team.",
+      "Completed a remote JavaScript development internship focused on practical front-end development and enterprise software engineering.",
     highlights: [
-      "Implemented front-end features with JavaScript and TypeScript in an Agile team.",
-      "Reviewed code and collaborated across time zones with senior engineers.",
-      "Strengthened testing and code-quality practices on the project.",
+      "Developed front-end features using JavaScript and TypeScript.",
+      "Practiced writing maintainable, structured JavaScript code.",
+      "Strengthened testing skills and code-quality practices.",
     ],
-    tech: ["JavaScript", "TypeScript", "Testing", "Agile"],
+    tech: ["JavaScript", "TypeScript", "Testing"],
   },
   {
     company: "USOFT - Round Umbrella LLC",
@@ -65,19 +80,5 @@ export const roles: Role[] = [
       "Improved page performance and cross-browser consistency.",
     ],
     tech: ["JavaScript", "HTML", "CSS", "UI engineering"],
-  },
-  {
-    company: "IT PARK Uzbekistan",
-    title: "Front-End Engineer",
-    period: "Dec 2021 - Feb 2025",
-    location: "Uzbekistan",
-    summary:
-      "Started my professional journey here - turning designs into production front ends and learning to ship.",
-    highlights: [
-      "Developed front-end features for multiple internal and public products.",
-      "Collaborated with designers on component systems and reusable UI patterns.",
-      "Grew from a junior contributor into an engineer trusted with full features.",
-    ],
-    tech: ["JavaScript", "React", "HTML", "CSS", "Git"],
-  },
+  }
 ];
