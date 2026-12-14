@@ -5,7 +5,8 @@ import { ArrowUpRight } from "lucide-react";
 import { ActionLink } from "@/components/ActionLink";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SocialLinks } from "@/components/SocialLinks";
-import { profile, projects } from "@/data/profile";
+import { profile } from "@/data/profile";
+import { projects } from "@/data/projects";
 
 const featured = projects.filter((project) => project.featured).slice(0, 3);
 

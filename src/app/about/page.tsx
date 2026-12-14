@@ -12,7 +12,9 @@ import {
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
 import { SocialLinks } from "@/components/SocialLinks";
-import { principles, profile, skillGroups } from "@/data/profile";
+import { principles } from "@/data/principles";
+import { profile } from "@/data/profile";
+import { skillGroups } from "@/data/skills";
 
 const tabIcons = {
   frontend: Monitor,

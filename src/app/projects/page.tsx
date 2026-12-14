@@ -6,12 +6,12 @@ import { useState } from "react";
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
 import { ProjectCard } from "@/components/ProjectCard";
+import { profile } from "@/data/profile";
 import {
-  profile,
   projectCategories,
   projects,
   type ProjectCategory,
-} from "@/data/profile";
+} from "@/data/projects";
 
 type Filter = "all" | ProjectCategory;
 

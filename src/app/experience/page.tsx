@@ -4,7 +4,9 @@ import { Card, NumberTicker, Timeline } from "@nitrobrain/ui";
 import { ArrowUpRight, Building2, Code2, Cpu, Terminal } from "lucide-react";
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
-import { openSource, profile, roles } from "@/data/profile";
+import { roles } from "@/data/experience";
+import { openSource } from "@/data/open-source";
+import { profile } from "@/data/profile";
 
 const ossIcons = [
   <Code2 size={18} aria-hidden="true" key="code" />,
@@ -55,9 +57,14 @@ export default function ExperiencePage() {
         <Timeline
           items={roles.map((role) => ({
             id: `${role.company}-${role.period}`,
-            title: `${role.title} · ${role.company}`,
-            timestamp: `${role.period} · ${role.location}`,
-            description: `${role.summary} ${role.highlights.join(" ")} Tech: ${role.tech.join(", ")}.`,
+            title: role.title,
+            subtitle: role.company,
+            meta: role.location,
+            timestamp: role.period,
+            current: role.current,
+            description: role.summary,
+            bullets: role.highlights,
+            tags: role.tech,
           }))}
         />
       </section>
