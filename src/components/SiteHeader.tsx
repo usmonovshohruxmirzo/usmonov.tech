@@ -1,11 +1,6 @@
 "use client";
 
-import {
-  BottomNavbar,
-  Button,
-  Navbar,
-  ThemeToggle,
-} from "@nitrobrain/ui";
+import { BottomNavbar, Button, Navbar, ThemeToggle } from "@nitrobrain/ui";
 import {
   ArrowUpRight,
   BriefcaseBusiness,
@@ -16,7 +11,7 @@ import {
 } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import type { MouseEvent } from "react";
-import { navigation } from "@/data/profile";
+import { navigation } from "@/data/navigation";
 import Link from "next/link";
 
 const mobileNavigation = [
@@ -92,7 +87,6 @@ export function SiteHeader() {
           }
           ariaLabel="Mobile navigation"
           fixed={false}
-          showLabels={false}
           className="site-bottom-navbar min-w-0 flex-1 !w-full !px-0"
         />
 
