@@ -1,6 +1,7 @@
 "use client";
 
 import { Breadcrumbs } from "@nitrobrain/ui";
+import { Home } from "lucide-react";
 
 type PageIntroProps = {
   title: React.ReactNode;
@@ -18,7 +19,7 @@ export function PageIntro({
   return (
     <header className="max-w-[860px] pb-0 pt-[clamp(2rem,4vw,3rem)]">
       <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: current }]}
+        items={[{ label: "Home", href: "/", icon: Home }, { label: current }]}
         className="mb-5"
       />
       <h1 className="text-[clamp(2rem,4.4vw,3rem)] font-semibold leading-[1.06] -tracking-[0.04em]">{title}</h1>
