@@ -1,7 +1,7 @@
 "use client";
 
 import { BriefcaseBusiness, GitFork, Play, Send, X } from "lucide-react";
-import { socials } from "@/data/profile";
+import { socials } from "@/data/socials";
 
 const icons = {
   github: <GitFork size={17} aria-hidden="true" />,
