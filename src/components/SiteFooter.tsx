@@ -2,7 +2,10 @@
 
 import { Footer } from "@nitrobrain/ui";
 import { BriefcaseBusiness, GitFork, Play, Send, X } from "lucide-react";
-import { navigation, profile, projects, socials } from "@/data/profile";
+import { navigation } from "@/data/navigation";
+import { profile } from "@/data/profile";
+import { projects } from "@/data/projects";
+import { socials } from "@/data/socials";
 
 const iconFor = {
   github: <GitFork size={17} aria-hidden="true" />,
@@ -21,9 +24,8 @@ export function SiteFooter() {
   const featured = projects.filter((project) => project.featured);
 
   return (
-    <div className="mx-auto mt-[clamp(3rem,6vw,4.5rem)] w-full max-w-shell pb-6">
+    <div className="mx-auto mt-[clamp(3rem,6vw,4.5rem)] w-full max-w-shell pb-6 px-[var(--gutter)]">
       <Footer
-        variant="default"
         brand={<span className="text-[15px] font-semibold -tracking-[0.02em]">{profile.name}</span>}
         description="Full-stack software engineer building web, mobile, desktop and systems software. Maintainer of NitroBrain and the Nitro open-source family."
         status={{ label: "Available for select work", variant: "success" }}
