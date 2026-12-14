@@ -87,7 +87,7 @@ export function SiteHeader() {
         ariaLabel="Mobile navigation"
       />
 
-      <div className="fixed top-5 right-5 z-40">
+      <div className="md:hidden fixed top-5 right-5 z-40">
         <ThemeToggle size="md" themes={["white", "dark"]} />
       </div>
     </>
