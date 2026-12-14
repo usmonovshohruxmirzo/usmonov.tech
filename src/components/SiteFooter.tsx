@@ -49,7 +49,7 @@ export function SiteFooter() {
             href: social.href,
             icon: icons[social.id as keyof typeof icons],
           }))}
-        copyright={`© ${new Date().getFullYear()}. Built with NitroUI`}
+        copyright={`© ${new Date().getFullYear()} ${profile.name}. Built with NitroUI`}
       />
     </div>
   );
