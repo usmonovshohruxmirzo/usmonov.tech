@@ -1,6 +1,16 @@
 "use client";
 
-import { Alert, Button, Input, Textarea } from "@nitrobrain/ui";
+import {
+  Alert,
+  Button,
+  Divider,
+  Form,
+  FormActions,
+  FormRow,
+  Input,
+  Textarea,
+} from "@nitrobrain/ui";
+import { Lock, MessageSquare, Send } from "lucide-react";
 import { useState } from "react";
 import { profile } from "@/data/profile";
 
@@ -56,8 +66,22 @@ export function ContactForm() {
   };
 
   return (
-    <form className="ui-surface flex flex-col gap-5 p-5 sm:p-6" onSubmit={handleSubmit} noValidate>
-      <div className="grid grid-cols-1 gap-4 min-[661px]:grid-cols-2">
+    <Form className="flex w-full flex-col" onSubmit={handleSubmit}>
+      <div className="flex flex-col gap-1.5">
+        <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-subtle">
+          <MessageSquare size={12} aria-hidden="true" />
+          Project inquiry
+        </span>
+        <h2 className="text-[clamp(1.35rem,2.4vw,1.7rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
+          Tell me what you&apos;re building
+        </h2>
+        <p className="max-w-[52ch] text-[0.93rem] leading-[1.65] text-muted">
+          A little context goes a long way: what it is, where you&apos;re stuck,
+          and the timeline you have in mind.
+        </p>
+      </div>
+
+      <FormRow columns={2} className="mt-7">
         <Input
           id="contact-name"
           label="Your name"
@@ -79,17 +103,17 @@ export function ContactForm() {
           errorMessage={errors.email}
           autoComplete="email"
         />
-        <div className="min-[661px]:col-span-2">
+        <div className="sm:col-span-2">
           <Input
             id="contact-subject"
-            label="Subject"
+            label="Subject (optional)"
             placeholder="Product build, design system, open source…"
             value={fields.subject}
             onChange={(event) => update("subject", event.target.value)}
             autoComplete="off"
           />
         </div>
-        <div className="min-[661px]:col-span-2">
+        <div className="sm:col-span-2">
           <Textarea
             id="contact-message"
             label="Message"
@@ -103,27 +127,41 @@ export function ContactForm() {
             errorMessage={errors.message}
           />
         </div>
-      </div>
+      </FormRow>
 
-      {sent ? (
-        <div className="flex flex-col gap-2.5">
-          <Alert variant="success" title="Your email draft is ready">
+      <div aria-live="polite">
+        {sent ? (
+          <Alert
+            className="mt-5"
+            variant="success"
+            title="Your email draft is ready"
+          >
             Your mail app should be open with the message prefilled. If nothing
             happened, write to{" "}
             <a href={`mailto:${profile.email}`}>{profile.email}</a> directly.
           </Alert>
-        </div>
-      ) : null}
-
-      <div className="flex flex-wrap items-center justify-between gap-3.5">
-        <p className="max-w-[42ch] text-[11.5px] leading-[1.5] text-subtle">
-          This opens your email client with everything prefilled - no data ever
-          leaves this page.
-        </p>
-        <Button type="submit" size="lg">
-          Send message
-        </Button>
+        ) : null}
       </div>
-    </form>
+
+      <Divider className="mt-6" />
+
+      <FormActions align="between" className="mt-1">
+        <p className="flex items-start gap-2 text-[11.5px] leading-[1.5] text-subtle min-[661px]:max-w-[44ch]">
+          <Lock size={13} className="mt-px shrink-0" aria-hidden="true" />
+          <span>
+            This opens your email client with everything prefilled - no data
+            ever leaves this page.
+          </span>
+        </p>
+        <Button
+          type="submit"
+          size="lg"
+          className="w-full shrink-0 min-[661px]:w-auto"
+        >
+          Send message
+          <Send size={15} aria-hidden="true" />
+        </Button>
+      </FormActions>
+    </Form>
   );
 }
