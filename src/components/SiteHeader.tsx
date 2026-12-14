@@ -78,22 +78,18 @@ export function SiteHeader() {
           />
         </div>
       </header>
-      <footer className="site-footer fixed inset-x-0 bottom-0 z-[100] flex items-center  gap-2 px-[var(--gutter)]">
-        <BottomNavbar
-          items={mobileNavigation}
-          value={activeItemId}
-          onItemClick={(item) =>
-            router.push(`/${item.id === "home" ? "" : item.id}`)
-          }
-          ariaLabel="Mobile navigation"
-          fixed={false}
-          className="site-bottom-navbar min-w-0 flex-1 !w-full !px-0"
-        />
+      <BottomNavbar
+        items={mobileNavigation}
+        value={activeItemId}
+        onItemClick={(item) =>
+          router.push(`/${item.id === "home" ? "" : item.id}`)
+        }
+        ariaLabel="Mobile navigation"
+      />
 
-        <div className="shrink-0">
-          <ThemeToggle size="lg" themes={["white", "dark"]} />
-        </div>
-      </footer>
+      <div className="fixed top-5 right-5 z-40">
+        <ThemeToggle size="md" themes={["white", "dark"]} />
+      </div>
     </>
   );
 }
