@@ -63,7 +63,7 @@ export function SiteHeader() {
             ariaLabel="Main navigation"
             logo={
               <Link href="/" className="whitespace-nowrap text-[15px] font-semibold -tracking-[0.02em] text-foreground">
-                usmonov.dev
+                usmonov.tech
               </Link>
             }
             endSlot={
@@ -85,6 +85,7 @@ export function SiteHeader() {
           router.push(`/${item.id === "home" ? "" : item.id}`)
         }
         ariaLabel="Mobile navigation"
+        className="md:hidden"
       />
 
       <div className="md:hidden fixed top-5 right-5 z-40">
