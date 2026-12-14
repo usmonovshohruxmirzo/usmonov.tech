@@ -9,7 +9,7 @@ export const profile = {
     "Polyglot engineer crafting web, mobile, desktop and systems software. Maintainer of NitroBrain, NitroUI, NitroVim and NitroOS.",
   location: "Navoiy, Uzbekistan",
   timezone: "GMT+5",
-  email: "usmonovshohruxmirzo@gmail.com",
+  email: "shokhrukhmirzo.usmonov@gmail.com",
   website: "https://usmonov.dev",
   avatar: "https://avatars.githubusercontent.com/u/94287375?v=4",
   github: "https://github.com/usmonovshohruxmirzo",
