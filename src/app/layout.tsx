@@ -14,7 +14,7 @@ const geistSans = Geist({
 const themeScript = `(function(){try{var t=localStorage.getItem("nitro-ui-theme");var ok=["dark","white","nitro","brain","sakura","macaron","sky","dust","farcry","aurora","volcano","abyss","graphite","arctic","dusk"];if(t&&ok.indexOf(t)>-1){document.documentElement.setAttribute("data-theme",t)}}catch(e){}})();`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://usmonov.dev"),
+  metadataBase: new URL("https://usmonov.tech"),
   title: {
     default: `${profile.name} - Full-Stack Software Engineer`,
     template: `%s - ${profile.name}`,

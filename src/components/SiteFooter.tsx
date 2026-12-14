@@ -51,7 +51,7 @@ export function SiteFooter() {
               { label: "Email", href: `mailto:${profile.email}` },
               { label: "GitHub", href: profile.github, external: true },
               { label: "LinkedIn", href: profile.linkedin, external: true },
-              { label: "usmonov.dev", href: profile.website, external: true },
+              { label: "usmonov.tech", href: profile.website, external: true },
             ],
           },
         ]}
@@ -62,7 +62,7 @@ export function SiteFooter() {
             href: social.href,
             icon: iconFor[social.id as keyof typeof iconFor],
           }))}
-        copyright={`© ${new Date().getFullYear()} ${profile.name}`}
+        copyright={`© ${new Date().getFullYear()}. Built with NitroUI`}
       />
     </div>
   );

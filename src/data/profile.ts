@@ -10,7 +10,7 @@ export const profile = {
   location: "Navoiy, Uzbekistan",
   timezone: "GMT+5",
   email: "shokhrukhmirzo.usmonov@gmail.com",
-  website: "https://usmonov.dev",
+  website: "https://usmonov.tech",
   avatar: "https://avatars.githubusercontent.com/u/94287375?v=4",
   github: "https://github.com/usmonovshohruxmirzo",
   linkedin: "https://www.linkedin.com/in/usmonovshohruxmirzo",
