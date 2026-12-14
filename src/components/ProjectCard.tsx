@@ -2,7 +2,7 @@
 
 import { Badge, Card } from "@nitrobrain/ui";
 import { ArrowUpRight, Code2, Cpu, Monitor, Smartphone, Globe2 } from "lucide-react";
-import type { Project, ProjectCategory } from "@/data/profile";
+import type { Project, ProjectCategory } from "@/data/projects";
 
 const categoryMeta: Record<
   ProjectCategory,
