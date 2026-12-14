@@ -21,8 +21,8 @@ export const profile = {
   gitlab: "https://gitlab.com/usmonovshohruxmirzo",
   available: true,
   bio: [
-    "I'm Shohruhmirzo - a full-stack software engineer from Navoiy, Uzbekistan. I care about the whole stack: from the pixel a user taps, to the API that answers it, to the kernel that schedules it.",
-    "My journey started in 2021 as a front-end engineer at IT PARK Uzbekistan, and grew through product teams at EPAM Systems and USOFT before I went all-in on open source. Today I maintain NitroBrain and a family of developer tools - NitroUI, NitroVim, NitroOS, NitroShell and NitroBrainLabs.",
-    "I work across TypeScript, C#, Python, Lua and Rust, and I enjoy the unglamorous parts of engineering: clean architecture, tests that mean something, and tooling that removes friction for other developers.",
+    "I'm Shohruhmirzo - a software engineer from Navoiy, Uzbekistan. Programming is a huge part of my life. I genuinely love building software, exploring how things work under the hood, and turning ideas into things people can actually use.",
+    "My journey started in 2021 as a front-end engineer at IT PARK Uzbekistan, followed by experience at EPAM Systems. Today, I'm deeply passionate about open source, maintaining NitroBrain and building an ecosystem of developer tools, including NitroUI, NitroVim, NitroOS, NitroShell and NitroBrain Labs. I love creating things from scratch, sharing them with the community, and making tools that solve real problems.",
+    "I work across TypeScript, C#, Python, Lua and Rust, with interests spanning application development, software architecture, developer tooling, and systems engineering. I enjoy the unglamorous parts of engineering: understanding the internals, writing meaningful tests, designing maintainable systems, and continuously learning. For me, building software isn't just a job - it's something I genuinely enjoy doing, every single day.",
   ],
 } as const;
