@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@nitrobrain/ui": "^2.2.1",
+    "@nitrobrain/ui": "^2.3.0",
     "@react-three/drei": "^10.0.8",
     "@react-three/fiber": "^9.1.2",
     "lucide-react": "^1.91.0",
