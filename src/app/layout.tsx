@@ -5,6 +5,8 @@ import "./globals.css";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { profile } from "@/data/profile";
+import Link from "next/link";
+import { IconoirProvider } from "iconoir-react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -77,17 +79,19 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className={`${geistSans.variable} flex min-h-dvh flex-col`}>
-        <a
-          className="fixed left-4 -top-20 z-[200] rounded-[10px] bg-foreground px-4 py-2.5 text-[13px] font-semibold text-canvas transition-[top] duration-200 focus:top-3"
-          href="#main"
-        >
-          Skip to content
-        </a>
-        <SiteHeader />
-        <main id="main" className="flex-1">
-          {children}
-        </main>
-        <SiteFooter />
+        <IconoirProvider iconProps={{ strokeWidth: 1.5 }}>
+          <Link
+            className="fixed left-4 -top-20 z-[200] rounded-[10px] bg-foreground px-4 py-2.5 text-[13px] font-semibold text-canvas transition-[top] duration-200 focus:top-3"
+            href="#main"
+          >
+            Skip to content
+          </Link>
+          <SiteHeader />
+          <main id="main" className="flex-1">
+            {children}
+          </main>
+          <SiteFooter />
+        </IconoirProvider>
       </body>
     </html>
   );

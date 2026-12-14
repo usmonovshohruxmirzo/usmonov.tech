@@ -1,7 +1,7 @@
 "use client";
 
 import { Breadcrumbs } from "@nitrobrain/ui";
-import { Home } from "lucide-react";
+import { Home } from "iconoir-react";
 
 type PageIntroProps = {
   title: React.ReactNode;

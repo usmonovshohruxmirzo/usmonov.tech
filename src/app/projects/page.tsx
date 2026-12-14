@@ -1,7 +1,7 @@
 "use client";
 
 import { SegmentedControl } from "@nitrobrain/ui";
-import { ArrowUpRight, GitFork } from "lucide-react";
+import { ArrowUpRight, Github } from "iconoir-react";
 import { useState } from "react";
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
@@ -72,13 +72,12 @@ export default function ProjectsPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <GitFork size={15} aria-hidden="true" />
+              <Github aria-hidden="true" />
               github.com/usmonovshohruxmirzo
-              <ArrowUpRight size={13} aria-hidden="true" />
+              <ArrowUpRight fontSize={10} aria-hidden="true" />
             </a>
             <ActionLink href="/contact" size="lg">
               Work with me
-              <ArrowUpRight size={15} aria-hidden="true" />
             </ActionLink>
           </div>
         </div>

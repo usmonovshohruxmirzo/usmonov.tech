@@ -4,11 +4,11 @@ import { Avatar, Badge, Card, Divider, KeyValueList, Tabs } from "@nitrobrain/ui
 import {
   ArrowUpRight,
   Database,
-  Monitor,
-  Smartphone,
-  FlaskConical,
+  Computer,
+  SmartphoneDevice,
+  Cube,
   Terminal,
-} from "lucide-react";
+} from "iconoir-react";
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
 import { SocialLinks } from "@/components/SocialLinks";
@@ -17,11 +17,11 @@ import { profile } from "@/data/profile";
 import { skillGroups } from "@/data/skills";
 
 const tabIcons = {
-  frontend: Monitor,
+  frontend: Computer,
   backend: Database,
-  platform: Smartphone,
+  platform: SmartphoneDevice,
   systems: Terminal,
-  quality: FlaskConical,
+  quality: Cube,
 } as const;
 
 export default function AboutPage() {
@@ -81,7 +81,7 @@ export default function AboutPage() {
             <div className="flex flex-wrap gap-2">
               <ActionLink href="/projects" size="sm">
                 See projects
-                <ArrowUpRight size={13} aria-hidden="true" />
+                <ArrowUpRight fontSize={10} aria-hidden="true" />
               </ActionLink>
               <ActionLink href="/contact" size="sm" variant="secondary" appearance="outlined">
                 Get in touch
@@ -168,7 +168,7 @@ export default function AboutPage() {
           <div className="flex flex-wrap items-center gap-3.5">
             <ActionLink href="/contact" size="lg">
               Contact me
-              <ArrowUpRight size={15} aria-hidden="true" />
+              <ArrowUpRight fontSize={12} aria-hidden="true" />
             </ActionLink>
           </div>
         </div>

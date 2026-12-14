@@ -1,7 +1,7 @@
 "use client";
 
 import { Card, NumberTicker, Timeline } from "@nitrobrain/ui";
-import { ArrowUpRight, Building2, Code2, Cpu, Terminal } from "lucide-react";
+import { Code, Cpu, Terminal, Building, ArrowUpRight } from "iconoir-react";
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
 import { roles } from "@/data/experience";
@@ -9,10 +9,10 @@ import { openSource } from "@/data/open-source";
 import { profile } from "@/data/profile";
 
 const ossIcons = [
-  <Code2 size={18} aria-hidden="true" key="code" />,
-  <Terminal size={18} aria-hidden="true" key="terminal" />,
-  <Cpu size={18} aria-hidden="true" key="cpu" />,
-  <Building2 size={18} aria-hidden="true" key="buildings" />,
+  <Code fontSize={18} aria-hidden="true" key="code" />,
+  <Terminal fontSize={18} aria-hidden="true" key="terminal" />,
+  <Cpu fontSize={18} aria-hidden="true" key="cpu" />,
+  <Building fontSize={18} aria-hidden="true" key="buildings" />,
 ];
 
 export default function ExperiencePage() {
@@ -30,7 +30,7 @@ export default function ExperiencePage() {
           rel="noopener noreferrer"
         >
           Full history on LinkedIn
-          <ArrowUpRight size={13} aria-hidden="true" />
+          <ArrowUpRight fontSize={10} aria-hidden="true" />
         </a>
       </PageIntro>
 
@@ -109,7 +109,7 @@ export default function ExperiencePage() {
           <div className="flex flex-wrap items-center gap-3.5">
             <ActionLink href="/contact" size="lg">
               Let&apos;s talk
-              <ArrowUpRight size={15} aria-hidden="true" />
+              <ArrowUpRight fontSize={12} aria-hidden="true" />
             </ActionLink>
           </div>
         </div>

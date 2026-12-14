@@ -10,38 +10,15 @@ import {
   Panel,
   StatusDot,
 } from "@nitrobrain/ui";
-import {
-  ArrowUpRight,
-  BriefcaseBusiness,
-  Check,
-  Copy,
-  GitFork,
-  Play,
-  Send,
-  X,
-} from "lucide-react";
+
 import { useState } from "react";
 import { ContactForm } from "@/components/ContactForm";
 import { PageIntro } from "@/components/PageIntro";
 import { faqs } from "@/data/faqs";
 import { profile } from "@/data/profile";
 import { socials } from "@/data/socials";
-
-const socialIcons: Record<string, React.ReactNode> = {
-  github: <GitFork aria-hidden="true" />,
-  linkedin: <BriefcaseBusiness aria-hidden="true" />,
-  telegram: <Send aria-hidden="true" />,
-  twitter: <X aria-hidden="true" />,
-  youtube: <Play aria-hidden="true" />,
-  leetcode: (
-    <span
-      aria-hidden="true"
-      className="text-[9px] font-bold -tracking-[0.02em]"
-    >
-      LC
-    </span>
-  ),
-};
+import { ArrowUpRight, Check, Copy } from "iconoir-react";
+import { icons } from "@/components/SocialLinks";
 
 export default function ContactPage() {
   const [copied, setCopied] = useState(false);
@@ -102,15 +79,15 @@ export default function ContactPage() {
                     onClick={copyEmail}
                   >
                     {copied ? (
-                      <Check size={14} aria-hidden="true" />
+                      <Check fontSize={14} aria-hidden="true" />
                     ) : (
-                      <Copy size={14} aria-hidden="true" />
+                      <Copy fontSize={14} aria-hidden="true" />
                     )}
                     {copied ? "Copied" : "Copy email"}
                   </Button>
                   <Button size="sm" onClick={openEmail}>
                     Email me
-                    <ArrowUpRight size={14} aria-hidden="true" />
+                    <ArrowUpRight fontSize={14} aria-hidden="true" />
                   </Button>
                   <span className="sr-only" aria-live="polite">
                     {copied ? "Email address copied to clipboard" : ""}
@@ -132,7 +109,8 @@ export default function ContactPage() {
               <Divider label="Find me online" />
               <div className="mt-4 flex flex-wrap items-center gap-2">
                 {socials.map((social) => {
-                  const icon = socialIcons[social.id];
+                  const icon = icons[social.id];
+
                   if (!icon) return null;
 
                   return (
@@ -187,7 +165,7 @@ export default function ContactPage() {
                 onClick={openEmail}
               >
                 Email me
-                <ArrowUpRight size={13} aria-hidden="true" />
+                <ArrowUpRight fontSize={10} aria-hidden="true" />
               </Button>
             </Panel>
           </div>

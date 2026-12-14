@@ -10,9 +10,9 @@ import {
   Input,
   Textarea,
 } from "@nitrobrain/ui";
-import { Lock, MessageSquare, Send } from "lucide-react";
 import { useState } from "react";
 import { profile } from "@/data/profile";
+import { Lock, Message } from "iconoir-react";
 
 type Fields = {
   name: string;
@@ -69,7 +69,7 @@ export function ContactForm() {
     <Form className="flex w-full flex-col" onSubmit={handleSubmit}>
       <div className="flex flex-col gap-1.5">
         <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-subtle">
-          <MessageSquare size={12} aria-hidden="true" />
+          <Message fontSize={10} aria-hidden="true" />
           Project inquiry
         </span>
         <h2 className="text-[clamp(1.35rem,2.4vw,1.7rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
@@ -147,7 +147,7 @@ export function ContactForm() {
 
       <FormActions align="between" className="mt-1">
         <p className="flex items-start gap-2 text-[11.5px] leading-[1.5] text-subtle min-[661px]:max-w-[44ch]">
-          <Lock size={13} className="mt-px shrink-0" aria-hidden="true" />
+          <Lock fontSize={10} className="mt-px shrink-0" aria-hidden="true" />
           <span>
             This opens your email client with everything prefilled - no data
             ever leaves this page.
@@ -159,7 +159,6 @@ export function ContactForm() {
           className="w-full shrink-0 min-[661px]:w-auto"
         >
           Send message
-          <Send size={15} aria-hidden="true" />
         </Button>
       </FormActions>
     </Form>

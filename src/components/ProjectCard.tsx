@@ -1,20 +1,20 @@
 "use client";
 
 import { Badge, Card } from "@nitrobrain/ui";
-import { ArrowUpRight, Code2, Cpu, Monitor, Smartphone, Globe2 } from "lucide-react";
+import { ArrowUp, Code, Cpu, Computer, SmartphoneDevice, Www } from "iconoir-react";
 import type { Project, ProjectCategory } from "@/data/projects";
 
 const categoryMeta: Record<
   ProjectCategory,
   { label: string; icon: React.ReactNode }
 > = {
-  oss: { label: "Open source", icon: <Code2 size={18} aria-hidden="true" /> },
-  web: { label: "Web", icon: <Globe2 size={18} aria-hidden="true" /> },
-  desktop: { label: "Desktop", icon: <Monitor size={18} aria-hidden="true" /> },
-  systems: { label: "Systems", icon: <Cpu size={18} aria-hidden="true" /> },
+  oss: { label: "Open source", icon: <Code fontSize={18} aria-hidden="true" /> },
+  web: { label: "Web", icon: <Www fontSize={18} aria-hidden="true" /> },
+  desktop: { label: "Desktop", icon: <Computer fontSize={18} aria-hidden="true" /> },
+  systems: { label: "Systems", icon: <Cpu fontSize={18} aria-hidden="true" /> },
   mobile: {
     label: "Mobile",
-    icon: <Smartphone size={18} aria-hidden="true" />,
+    icon: <SmartphoneDevice fontSize={18} aria-hidden="true" />,
   },
 };
 
@@ -54,7 +54,7 @@ export function ProjectCard({ project }: { project: Project }) {
           rel="noopener noreferrer"
         >
           Live demo
-          <ArrowUpRight size={13} aria-hidden="true" />
+          <ArrowUp fontSize={13} aria-hidden="true" />
         </a>
       ) : null}
     </Card>

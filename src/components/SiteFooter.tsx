@@ -1,24 +1,11 @@
 "use client";
 
 import { Footer } from "@nitrobrain/ui";
-import { BriefcaseBusiness, GitFork, Play, Send, X } from "lucide-react";
 import { navigation } from "@/data/navigation";
 import { profile } from "@/data/profile";
 import { projects } from "@/data/projects";
 import { socials } from "@/data/socials";
-
-const iconFor = {
-  github: <GitFork size={17} aria-hidden="true" />,
-  linkedin: <BriefcaseBusiness size={17} aria-hidden="true" />,
-  telegram: <Send size={17} aria-hidden="true" />,
-  twitter: <X size={17} aria-hidden="true" />,
-  youtube: <Play size={17} aria-hidden="true" />,
-  leetcode: (
-    <span aria-hidden="true" className="inline-flex items-center justify-center text-[9px] font-bold -tracking-[0.02em]">
-      LC
-    </span>
-  ),
-} as const;
+import { icons } from "./SocialLinks";
 
 export function SiteFooter() {
   const featured = projects.filter((project) => project.featured);
@@ -56,11 +43,11 @@ export function SiteFooter() {
           },
         ]}
         socials={socials
-          .filter((social) => social.id in iconFor)
+          .filter((social) => social.id in icons)
           .map((social) => ({
             label: social.label,
             href: social.href,
-            icon: iconFor[social.id as keyof typeof iconFor],
+            icon: icons[social.id as keyof typeof icons],
           }))}
         copyright={`© ${new Date().getFullYear()}. Built with NitroUI`}
       />

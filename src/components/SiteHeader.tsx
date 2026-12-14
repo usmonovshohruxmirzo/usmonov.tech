@@ -1,27 +1,20 @@
 "use client";
 
 import { BottomNavbar, Button, Navbar, ThemeToggle } from "@nitrobrain/ui";
-import {
-  ArrowUpRight,
-  BriefcaseBusiness,
-  FolderKanban,
-  House,
-  Mail,
-  UserRound,
-} from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import type { MouseEvent } from "react";
 import { navigation } from "@/data/navigation";
 import Link from "next/link";
+import { ArrowUpRight, Folder, Home, Linkedin, Mail, User } from "iconoir-react";
 
 const mobileNavigation = [
-  { id: "home", label: "Home", icon: <House aria-hidden="true" /> },
-  { id: "about", label: "About", icon: <UserRound aria-hidden="true" /> },
-  { id: "projects", label: "Projects", icon: <FolderKanban aria-hidden="true" /> },
+  { id: "home", label: "Home", icon: <Home aria-hidden="true" /> },
+  { id: "about", label: "About", icon: <User aria-hidden="true" /> },
+  { id: "projects", label: "Projects", icon: <Folder aria-hidden="true" /> },
   {
     id: "experience",
     label: "Experience",
-    icon: <BriefcaseBusiness aria-hidden="true" />,
+    icon: <Linkedin aria-hidden="true" />,
   },
   { id: "contact", label: "Contact", icon: <Mail aria-hidden="true" /> },
 ];
@@ -71,7 +64,7 @@ export function SiteHeader() {
                 <ThemeToggle size="md" themes={["white", "dark"]} className="hidden md:block" />
                 <Button size="md" className="hidden whitespace-nowrap sm:inline-flex" onClick={() => router.push("/contact")}>
                   Let&apos;s talk
-                  <ArrowUpRight size={14} aria-hidden="true" />
+                  <ArrowUpRight fontSize={12} aria-hidden="true" />
                 </Button>
               </div>
             }

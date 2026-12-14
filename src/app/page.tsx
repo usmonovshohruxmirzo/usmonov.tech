@@ -1,7 +1,7 @@
 "use client";
 
 import { Avatar, Badge, Card, KeyValueList, NumberTicker } from "@nitrobrain/ui";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "iconoir-react";
 import { ActionLink } from "@/components/ActionLink";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SocialLinks } from "@/components/SocialLinks";
@@ -41,7 +41,7 @@ export default function HomePage() {
           <div className="mt-[26px] flex flex-wrap items-center gap-2.5">
             <ActionLink href="/projects" size="lg">
               View projects
-              <ArrowUpRight size={15} aria-hidden="true" />
+              <ArrowUpRight fontSize={10} aria-hidden="true" />
             </ActionLink>
             <ActionLink href="/contact" size="lg" variant="secondary" appearance="outlined">
               Contact me
@@ -93,7 +93,7 @@ export default function HomePage() {
             rel="noopener noreferrer"
           >
             GitHub profile
-            <ArrowUpRight size={13} aria-hidden="true" />
+            <ArrowUpRight fontSize={10} aria-hidden="true" />
           </a>
         </aside>
       </section>
@@ -118,7 +118,7 @@ export default function HomePage() {
           </div>
           <a className="inline-flex items-center gap-[5px] text-[13px] font-medium text-soft underline-offset-3 transition-colors hover:text-foreground hover:underline" href="/projects">
             All projects
-            <ArrowUpRight size={13} aria-hidden="true" />
+            <ArrowUpRight fontSize={10} aria-hidden="true" />
           </a>
         </div>
 
@@ -166,7 +166,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-center gap-3.5">
             <ActionLink href="/contact" size="lg">
               Start a conversation
-              <ArrowUpRight size={15} aria-hidden="true" />
+              <ArrowUpRight fontSize={12} aria-hidden="true" />
             </ActionLink>
             <a className="inline-flex items-center gap-[5px] text-[13px] font-medium text-soft underline-offset-3 transition-colors hover:text-foreground hover:underline" href={`mailto:${profile.email}`}>
               {profile.email}
