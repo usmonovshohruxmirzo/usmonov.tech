@@ -3,6 +3,7 @@ export type OpenSourceItem = {
   title: string;
   description: string;
   timestamp: string;
+  href: string;
 };
 
 export const openSource: OpenSourceItem[] = [
@@ -12,6 +13,7 @@ export const openSource: OpenSourceItem[] = [
     description:
       "React component library with 15 themes, squircle geometry and fully typed APIs - the design system this site is built with.",
     timestamp: "2024 - now",
+    href: "https://github.com/NitroUI",
   },
   {
     id: "nitrovim",
@@ -19,6 +21,7 @@ export const openSource: OpenSourceItem[] = [
     description:
       "Neovim distribution and a personal dotfiles setup tuned for a fast, keyboard-driven workflow.",
     timestamp: "2023 - now",
+    href: "https://github.com/NitroVim",
   },
   {
     id: "nitroos",
@@ -26,6 +29,7 @@ export const openSource: OpenSourceItem[] = [
     description:
       "Arch-based operating system with a customized Hyprland desktop and developer-first defaults.",
     timestamp: "2025 - now",
+    href: "https://github.com/Nitro-OS",
   },
   {
     id: "uzvim",
@@ -33,5 +37,6 @@ export const openSource: OpenSourceItem[] = [
     description:
       "Open-source tooling that makes Vim and Neovim accessible in Uzbek - documentation, syntax and learning resources.",
     timestamp: "2024 - now",
+    href: "https://github.com/uzvim",
   },
 ];
