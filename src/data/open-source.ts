@@ -29,9 +29,9 @@ export const openSource: OpenSourceItem[] = [
   },
   {
     id: "uzvim",
-    title: "uzvim & uzcss",
+    title: "uzvim",
     description:
-      "Open-source tools that make Vim and CSS accessible in Uzbek - documentation, syntax and a compiler.",
+      "Open-source tooling that makes Vim and Neovim accessible in Uzbek - documentation, syntax and learning resources.",
     timestamp: "2024 - now",
   },
 ];

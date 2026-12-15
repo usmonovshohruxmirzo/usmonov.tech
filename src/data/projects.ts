@@ -169,17 +169,6 @@ export const projects: Project[] = [
     year: "2025 - now",
   },
   {
-    slug: "uzcss",
-    name: "uzcss",
-    tagline: "Your CSS, in Uzbek.",
-    description:
-      "An open-source CSS preprocessor that lets developers write styles with Uzbek keywords, with a compiler, an editor syntax extension and examples.",
-    category: "oss",
-    tech: ["JavaScript", "CSS", "Compiler", "Tooling"],
-    href: "https://github.com/usmonovshohruxmirzo/uzcss",
-    year: "2025 - now",
-  },
-  {
     slug: "uzvim",
     name: "uzvim",
     tagline: "Vim and Neovim in Uzbek.",

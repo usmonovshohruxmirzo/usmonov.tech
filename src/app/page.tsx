@@ -101,7 +101,7 @@ export default function HomePage() {
       <section className="py-[var(--section-space)]">
         <div className="grid grid-cols-1 gap-2.5 min-[521px]:grid-cols-2 min-[861px]:grid-cols-4">
           <NumberTicker value={4} suffix="+" label="Years shipping software" />
-          <NumberTicker value={58} label="Public repositories" />
+          <NumberTicker value={projects.length} label="Projects built" />
           <NumberTicker value={9} label="Open-source organizations" />
           <NumberTicker value={10} suffix="+" label="Languages in the toolbox" />
         </div>
