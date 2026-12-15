@@ -1,6 +1,6 @@
 "use client";
 
-import { Avatar, Badge, Card, Divider, KeyValueList, Tabs } from "@nitrobrain/ui";
+import { Avatar, Badge, Card, Chip, Divider, KeyValueList, Tabs } from "@nitrobrain/ui";
 import {
   ArrowUpRight,
   Database,
@@ -23,6 +23,12 @@ const tabIcons = {
   systems: Terminal,
   quality: Cube,
 } as const;
+
+const totalSkills = skillGroups.reduce(
+  (total, group) =>
+    total + group.layers.reduce((count, layer) => count + layer.skills.length, 0),
+  0,
+);
 
 export default function AboutPage() {
   return (
@@ -103,32 +109,88 @@ export default function AboutPage() {
         </div>
 
         <Tabs
-          className="about-skills-tabs max-w-none"
+          className="about-skills-tabs max-w-none [&>[role=tabpanel]]:p-6"
           items={skillGroups.map((group) => {
             const Icon = tabIcons[group.id as keyof typeof tabIcons];
+            const skillCount = group.layers.reduce(
+              (count, layer) => count + layer.skills.length,
+              0,
+            );
+            const trackShare = Math.round((skillCount / totalSkills) * 100);
 
             return {
               id: group.id,
               label: group.label,
               icon: Icon,
               content: (
-                <Card
-                  eyebrow={`${group.skills.length} skills`}
-                  icon={<Icon aria-hidden="true" />}
-                  title={group.label}
-                  description={group.summary}
-                  variant="gradient"
-                  buttonLabel=""
-                  className="h-full [&>div>div:last-child]:hidden"
-                >
-                  <div className="flex flex-wrap gap-1.5">
-                    {group.skills.map((skill) => (
-                      <Badge key={skill} size="sm" variant="neutral">
-                        {skill}
-                      </Badge>
+                <div className="flex flex-col">
+                  <div className="flex flex-col gap-5 min-[761px]:flex-row min-[761px]:items-start min-[761px]:justify-between">
+                    <div className="flex min-w-0 items-start gap-3.5">
+                      <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-line bg-inset text-fg-soft [&_svg]:h-[19px] [&_svg]:w-[19px]">
+                        <Icon aria-hidden="true" />
+                      </span>
+                      <div className="min-w-0">
+                        <h3 className="text-[18px] font-medium leading-6 tracking-tight text-fg">
+                          {group.label}
+                        </h3>
+                        <p className="mt-1 max-w-[52ch] text-[13px] leading-5 text-fg-muted">
+                          {group.summary}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex shrink-0 items-start gap-5">
+                      <div className="text-left min-[761px]:text-right">
+                        <p className="text-[26px] font-medium leading-none tracking-tight tabular-nums text-fg">
+                          {skillCount}
+                        </p>
+                        <p className="mt-1.5 whitespace-nowrap text-[11px] text-fg-subtle">
+                          skills in this track
+                        </p>
+                      </div>
+                      <div className="mt-1 h-8 w-px shrink-0 bg-line" aria-hidden="true" />
+                      <div className="text-left min-[761px]:text-right">
+                        <p className="text-[26px] font-medium leading-none tracking-tight tabular-nums text-fg">
+                          {trackShare}%
+                        </p>
+                        <p className="mt-1.5 whitespace-nowrap text-[11px] text-fg-subtle">
+                          of {totalSkills} skills
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="mt-5 overflow-hidden rounded-xl border border-line">
+                    {group.layers.map((layer, index) => (
+                      <div
+                        key={layer.label}
+                        className="grid border-line [&:not(:first-child)]:border-t min-[661px]:grid-cols-[13rem_minmax(0,1fr)]"
+                      >
+                        <div className="flex items-baseline gap-2 bg-inset px-3.5 pb-0 pt-3 min-[661px]:flex-col min-[661px]:justify-center min-[661px]:gap-0.5 min-[661px]:py-3">
+                          <span className="text-[10px] tabular-nums text-fg-subtle">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+                          <span className="text-[12.5px] font-medium tracking-tight text-fg-soft">
+                            {layer.label}
+                          </span>
+                          <span className="hidden text-[11px] leading-4 text-fg-subtle min-[901px]:block">
+                            {layer.note}
+                          </span>
+                        </div>
+                        <div className="flex items-start gap-3 px-3.5 py-3">
+                          <div className="flex flex-wrap gap-1.5">
+                            {layer.skills.map((skill) => (
+                              <Chip key={skill} label={skill} variant="outlined" />
+                            ))}
+                          </div>
+                          <span className="ml-auto shrink-0 pt-1 text-[10px] tabular-nums text-fg-subtle">
+                            {String(layer.skills.length).padStart(2, "0")}
+                          </span>
+                        </div>
+                      </div>
                     ))}
                   </div>
-                </Card>
+                </div>
               ),
             };
           })}

@@ -39,12 +39,6 @@ body {
   display: none;
 }
 
-.about-skills-tabs [role="tabpanel"] {
-  border-color: transparent !important;
-  background: transparent !important;
-  padding: 0 !important;
-}
-
 @media (min-width: 640px) {
   .site-navbar [class~="sm:inline-flex"] {
     display: inline-flex !important;
