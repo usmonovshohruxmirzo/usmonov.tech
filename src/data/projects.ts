@@ -41,7 +41,7 @@ export const projects: Project[] = [
     category: "oss",
     tech: ["React", "TypeScript", "Tailwind CSS", "Design systems"],
     href: "https://github.com/NitroUI",
-    demo: "https://nitroui.nitrobrain.dev",
+    demo: "https://ui.nitrobrain.dev",
     org: "NitroUI",
     featured: true,
     year: "2024 - now",
