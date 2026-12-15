@@ -27,32 +27,19 @@ export const roles: Role[] = [
   },
   {
     company: "IT PARK Uzbekistan",
-    title: "Full-Stack Software Engineer",
-    period: "Oct 2023 - Feb 2025",
-    location: "Uzbekistan · Hybrid",
-    summary:
-      "Worked across front-end and back-end development, building application features and contributing to software products.",
-    highlights: [
-      "Developed full-stack features using C#, ASP.NET, React, and Vue.",
-      "Worked with relational databases, APIs, and application architecture.",
-      "Built desktop and web application functionality using modern development practices.",
-    ],
-    tech: ["C#", "ASP.NET", "WinForms", "React", "Vue", "SQL"],
-  },
-  {
-    company: "IT PARK Uzbekistan",
-    title: "Front-End Engineer & Instructor",
+    title: "Full-Stack Engineer & Instructor",
     period: "Dec 2021 - Feb 2025",
-    location: "Navoiy, Uzbekistan · On-site",
+    location: "Navoiy, Uzbekistan",
     summary:
-      "Started my professional journey here, developing modern front-end applications while teaching and mentoring aspiring developers.",
+      "Started my professional journey here, developing modern full-stack applications while teaching and mentoring aspiring developers.",
     highlights: [
-      "Developed and maintained responsive, accessible front-end applications using HTML5, CSS3, JavaScript, TypeScript, and React.",
+      "Developed full-stack features using C#, ASP.NET, React, and Vue, working with relational databases and APIs.",
+      "Built and maintained responsive, accessible front-end applications using HTML5, CSS3, JavaScript, TypeScript, and React.",
       "Contributed to UI component development and UX decisions, following modern web standards and best practices.",
       "Taught Front-End Development courses, mentoring 100+ students in core web technologies.",
       "Provided academic support, conducted code reviews, and guided students throughout their learning journey.",
     ],
-    tech: ["JavaScript", "TypeScript", "React", "HTML5", "CSS3", "Git", "Teaching"],
+    tech: ["C#", "ASP.NET", "WinForms", "React", "Vue", "TypeScript", "SQL", "Teaching"],
   },
   {
     company: "EPAM Systems",
@@ -70,7 +57,7 @@ export const roles: Role[] = [
   },
   {
     company: "USOFT - Round Umbrella LLC",
-    title: "Front-End Engineer",
+    title: "Front-End Engineer (Contract)",
     period: "Mar 2024 - Apr 2024",
     location: "Uzbekistan",
     summary:
@@ -80,5 +67,5 @@ export const roles: Role[] = [
       "Improved page performance and cross-browser consistency.",
     ],
     tech: ["JavaScript", "HTML", "CSS", "UI engineering"],
-  }
+  },
 ];
