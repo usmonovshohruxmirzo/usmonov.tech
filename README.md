@@ -11,7 +11,6 @@ Built with Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS and the [
 - `/projects` - filterable projects and published packages (npm, NuGet, PyPI)
 - `/experience` - career timeline and open-source work
 - `/contact` - direct contact details, inquiry form and FAQs
-- `/resume` - print-friendly résumé (use **Save as PDF** to export)
 
 ## Development
 
