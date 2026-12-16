@@ -20,18 +20,9 @@ body {
   font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
-.site-footer {
-  display: none;
-}
-
 @media (max-width: 767px) {
   body {
     padding-bottom: 6rem;
-  }
-
-  .site-footer {
-    display: flex;
-    padding-bottom: max(1rem, env(safe-area-inset-bottom));
   }
 }
 
@@ -92,3 +83,4 @@ body {
       scroll-behavior: smooth;
    }
 }
+
