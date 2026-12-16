@@ -12,10 +12,6 @@ export type PackageRegistry = {
   packages: RegistryPackage[];
 };
 
-/**
- * Profiles are the source of truth. Package lists were read from each registry
- * on 2026-12-15; update them when something new is published.
- */
 export const packageRegistries: PackageRegistry[] = [
   {
     id: "npm-nitrobrain",

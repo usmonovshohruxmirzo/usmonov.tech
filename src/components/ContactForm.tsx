@@ -43,20 +43,26 @@ export function ContactForm() {
     event.preventDefault();
 
     const nextErrors: Partial<Fields> = {};
-    if (!fields.name.trim()) nextErrors.name = "Tell me your name.";
+
+    if (!fields.name.trim()) {
+      nextErrors.name = "Tell me your name.";
+    }
+
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim())) {
       nextErrors.email = "A valid email address, please.";
     }
+
     if (!fields.message.trim() || fields.message.trim().length < 12) {
       nextErrors.message = "A little more detail helps (12+ characters).";
     }
 
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) return;
 
-    const subject = encodeURIComponent(
-      fields.subject.trim() || `Hello from ${fields.name.trim()}`,
-    );
+    if (Object.keys(nextErrors).length > 0) {
+      return;
+    }
+
+    const subject = encodeURIComponent(fields.subject.trim() || `Hello from ${fields.name.trim()}`);
     const body = encodeURIComponent(
       `Hi Shohruhmirzo,\n\n${fields.message.trim()}\n\n- ${fields.name.trim()}\n${fields.email.trim()}`,
     );
@@ -76,8 +82,8 @@ export function ContactForm() {
           Tell me what you&apos;re building
         </h2>
         <p className="max-w-[52ch] text-[0.93rem] leading-[1.65] text-muted">
-          A little context goes a long way: what it is, where you&apos;re stuck,
-          and the timeline you have in mind.
+          A little context goes a long way: what it is, where you&apos;re stuck, and the timeline
+          you have in mind.
         </p>
       </div>
 
@@ -131,13 +137,8 @@ export function ContactForm() {
 
       <div aria-live="polite">
         {sent ? (
-          <Alert
-            className="mt-5"
-            variant="success"
-            title="Your email draft is ready"
-          >
-            Your mail app should be open with the message prefilled. If nothing
-            happened, write to{" "}
+          <Alert className="mt-5" variant="success" title="Your email draft is ready">
+            Your mail app should be open with the message prefilled. If nothing happened, write to{" "}
             <a href={`mailto:${profile.email}`}>{profile.email}</a> directly.
           </Alert>
         ) : null}
@@ -149,16 +150,11 @@ export function ContactForm() {
         <p className="flex items-start gap-2 text-[11.5px] leading-[1.5] text-subtle min-[661px]:max-w-[44ch]">
           <Lock fontSize={10} className="mt-px shrink-0" aria-hidden="true" />
           <span>
-            This opens your email client with everything prefilled - no data
-            ever leaves this page.
+            This opens your email client with everything prefilled - no data ever leaves this page.
           </span>
         </p>
-        <Button
-          type="submit"
-          size="lg"
-          className="w-full shrink-0 min-[661px]:w-auto"
-        >
-          Send message
+        <Button type="submit" size="lg" className="w-full shrink-0 min-[661px]:w-auto">
+          Open email draft
         </Button>
       </FormActions>
     </Form>

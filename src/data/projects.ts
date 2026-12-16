@@ -26,11 +26,6 @@ export const projectCategories: {
   { id: "mobile", label: "Mobile" },
 ];
 
-/**
- * Hand-picked, mature projects from github.com/usmonovshohruxmirzo and the
- * NitroBrain organizations. Tutorials, practice repos and small experiments are
- * intentionally left out and live on GitHub instead.
- */
 export const projects: Project[] = [
   {
     slug: "nitroui",

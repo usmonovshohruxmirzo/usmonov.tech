@@ -8,11 +8,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { ProjectCard } from "@/components/ProjectCard";
 import { packageRegistries, totalPackages } from "@/data/packages";
 import { profile } from "@/data/profile";
-import {
-  projectCategories,
-  projects,
-  type ProjectCategory,
-} from "@/data/projects";
+import { projectCategories, projects, type ProjectCategory } from "@/data/projects";
 
 type Filter = "all" | ProjectCategory;
 
@@ -26,9 +22,7 @@ export function ProjectsView() {
   const [filter, setFilter] = useState<Filter>("all");
 
   const visible =
-    filter === "all"
-      ? projects
-      : projects.filter((project) => project.category === filter);
+    filter === "all" ? projects : projects.filter((project) => project.category === filter);
 
   const activeLabel =
     projectCategories.find((category) => category.id === filter)?.label ?? "This category";
@@ -43,7 +37,10 @@ export function ProjectsView() {
 
       <section className="pb-[var(--section-space)] pt-6">
         <div className="mb-[22px] flex flex-wrap items-center justify-between gap-3.5">
-          <div className="max-w-full overflow-x-auto pb-0.5 [&>div]:whitespace-nowrap" style={{ scrollbarWidth: "none" }}>
+          <div
+            className="max-w-full overflow-x-auto pb-0.5 [&>div]:whitespace-nowrap"
+            style={{ scrollbarWidth: "none" }}
+          >
             <SegmentedControl
               items={projectCategories.map((category) => ({
                 id: category.id,
@@ -93,10 +90,12 @@ export function ProjectsView() {
       <section className="py-[var(--section-space)]">
         <div className="mb-[22px] flex flex-col items-start justify-between gap-2.5 min-[661px]:flex-row min-[661px]:items-end min-[661px]:gap-6">
           <div>
-            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">Published packages</h2>
+            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
+              Published packages
+            </h2>
             <p className="mt-2 max-w-[60ch] text-[0.95rem] leading-[1.65] text-muted">
-              Libraries and tools published to npm, NuGet and PyPI under my
-              handles. Each package links to its registry page.
+              Libraries and tools published to npm, NuGet and PyPI under my handles. Each package
+              links to its registry page.
             </p>
           </div>
           <Badge size="sm" variant="neutral">
@@ -165,10 +164,12 @@ export function ProjectsView() {
       <section className="py-[var(--section-space)]">
         <div className="flex flex-col items-start justify-between gap-8 border-t border-line pt-9 min-[761px]:flex-row min-[761px]:items-center">
           <div>
-            <h2 className="text-[clamp(1.35rem,2.4vw,1.75rem)] font-semibold -tracking-[0.03em]">More on GitHub</h2>
+            <h2 className="text-[clamp(1.35rem,2.4vw,1.75rem)] font-semibold -tracking-[0.03em]">
+              More on GitHub
+            </h2>
             <p className="mt-2 max-w-[56ch] text-[14px] leading-[1.65] text-muted">
-              Experiments, language tools and low-level side projects live on
-              GitHub. Browse the repositories or open an issue.
+              Experiments, language tools and low-level side projects live on GitHub. Browse the
+              repositories or open an issue.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3.5">

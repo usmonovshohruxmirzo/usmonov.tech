@@ -1,14 +1,16 @@
 "use client";
 
-import { Avatar, Badge, Card, Chip, Divider, KeyValueList, ProgressBar, Tabs } from "@nitrobrain/ui";
 import {
-  ArrowUpRight,
-  Database,
-  Computer,
-  SmartphoneDevice,
-  Cube,
-  Terminal,
-} from "iconoir-react";
+  Avatar,
+  Badge,
+  Card,
+  Chip,
+  Divider,
+  KeyValueList,
+  ProgressBar,
+  Tabs,
+} from "@nitrobrain/ui";
+import { ArrowUpRight, Database, Computer, SmartphoneDevice, Cube, Terminal } from "iconoir-react";
 import { ActionLink } from "@/components/ActionLink";
 import { PageIntro } from "@/components/PageIntro";
 import { SocialLinks } from "@/components/SocialLinks";
@@ -25,8 +27,7 @@ const tabIcons = {
 } as const;
 
 const totalSkills = skillGroups.reduce(
-  (total, group) =>
-    total + group.layers.reduce((count, layer) => count + layer.skills.length, 0),
+  (total, group) => total + group.layers.reduce((count, layer) => count + layer.skills.length, 0),
   0,
 );
 
@@ -38,7 +39,10 @@ export function AboutView() {
         title="About me"
         description="I build software across the stack and across platforms, and I spend my free time on the low-level and tooling problems that make the rest of it possible."
       >
-        <SocialLinks className="mt-[22px] flex flex-wrap items-center gap-2" only={["github", "linkedin", "telegram"]} />
+        <SocialLinks
+          className="mt-[22px] flex flex-wrap items-center gap-2"
+          only={["github", "linkedin", "telegram"]}
+        />
       </PageIntro>
 
       <section className="py-[var(--section-space)]">
@@ -51,12 +55,7 @@ export function AboutView() {
 
           <aside className="flex flex-col gap-4 min-[901px]:sticky min-[901px]:top-24">
             <div className="flex items-center gap-3.5">
-              <Avatar
-                src={profile.avatar}
-                name={profile.name}
-                alt={profile.name}
-                size="lg"
-              />
+              <Avatar src={profile.avatar} name={profile.name} alt={profile.name} size="lg" />
               <div>
                 <h2 className="text-base font-semibold -tracking-[0.02em]">{profile.name}</h2>
                 <p className="mt-[3px] text-[13px] text-muted">{profile.role}</p>
@@ -77,9 +76,15 @@ export function AboutView() {
             />
 
             <div className="flex flex-wrap gap-1.5">
-              <Badge size="sm" variant="success">{profile.availabilityShort}</Badge>
-              <Badge size="sm" variant="neutral">GMT+5</Badge>
-              <Badge size="sm" variant="neutral">Remote</Badge>
+              <Badge size="sm" variant="success">
+                {profile.availabilityShort}
+              </Badge>
+              <Badge size="sm" variant="neutral">
+                GMT+5
+              </Badge>
+              <Badge size="sm" variant="neutral">
+                Remote
+              </Badge>
             </div>
 
             <Divider />
@@ -100,10 +105,12 @@ export function AboutView() {
       <section className="py-[var(--section-space)]">
         <div className="mb-[22px] flex flex-col items-start justify-between gap-2.5 min-[661px]:flex-row min-[661px]:items-end min-[661px]:gap-6">
           <div>
-            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">Skills</h2>
+            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
+              Skills
+            </h2>
             <p className="mt-2 max-w-[60ch] text-[0.95rem] leading-[1.65] text-muted">
-              A polyglot toolkit chosen per problem. I care less about the
-              language and more about the shape of the solution.
+              A polyglot toolkit chosen per problem. I care less about the language and more about
+              the shape of the solution.
             </p>
           </div>
         </div>
@@ -182,7 +189,9 @@ export function AboutView() {
       <section className="py-[var(--section-space)]">
         <div className="mb-[22px] flex flex-col items-start justify-between gap-2.5 min-[661px]:flex-row min-[661px]:items-end min-[661px]:gap-6">
           <div>
-            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">How I work</h2>
+            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
+              How I work
+            </h2>
           </div>
         </div>
 
@@ -203,11 +212,12 @@ export function AboutView() {
       <section className="py-[var(--section-space)]">
         <div className="flex flex-col items-start justify-between gap-8 border-t border-line pt-9 min-[761px]:flex-row min-[761px]:items-center">
           <div>
-            <h2 className="text-[clamp(1.35rem,2.4vw,1.75rem)] font-semibold -tracking-[0.03em]">Let&apos;s compare notes.</h2>
+            <h2 className="text-[clamp(1.35rem,2.4vw,1.75rem)] font-semibold -tracking-[0.03em]">
+              Let&apos;s compare notes.
+            </h2>
             <p className="mt-2 max-w-[56ch] text-[14px] leading-[1.65] text-muted">
-              Whether it&apos;s a product, a design system or an open-source
-              collaboration, I&apos;d like to hear about it. I&apos;m open to
-              full-time roles and select contract work.
+              Whether it&apos;s a product, a design system or an open-source collaboration, I&apos;d
+              like to hear about it. I&apos;m open to full-time roles and select contract work.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3.5">

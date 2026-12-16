@@ -2,7 +2,7 @@
 
 import React from "react";
 import { socials } from "@/data/socials";
-import { Github, Code, Telegram, Linkedin, Twitter, Youtube } from 'iconoir-react';
+import { Github, Code, Telegram, Linkedin, Twitter, Youtube } from "iconoir-react";
 import Link from "next/link";
 
 export const icons: Record<string, React.ReactNode> = {
@@ -11,7 +11,7 @@ export const icons: Record<string, React.ReactNode> = {
   telegram: <Telegram fontSize={12} aria-hidden="true" />,
   twitter: <Twitter fontSize={12} aria-hidden="true" />,
   youtube: <Youtube fontSize={12} aria-hidden="true" />,
-  leetcode: <Code fontSize={12} aria-hidden="true" />
+  leetcode: <Code fontSize={12} aria-hidden="true" />,
 } as const;
 
 export function SocialLinks({

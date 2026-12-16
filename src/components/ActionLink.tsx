@@ -15,11 +15,6 @@ type ActionLinkProps = {
   className?: string;
 };
 
-/**
- * NitroUI's Button is a <button>. This bridges it to the App Router so
- * internal links keep client-side navigation (and prefetching stays intact
- * everywhere else).
- */
 export function ActionLink({
   href,
   children,

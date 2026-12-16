@@ -47,10 +47,12 @@ export function ExperienceView() {
       <section className="py-[var(--section-space)]">
         <div className="mb-[22px] flex flex-col items-start justify-between gap-2.5 min-[661px]:flex-row min-[661px]:items-end min-[661px]:gap-6">
           <div>
-            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">Career</h2>
+            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
+              Career
+            </h2>
             <p className="mt-2 max-w-[60ch] text-[0.95rem] leading-[1.65] text-muted">
-              Product teams and open source, with a bias toward owning the whole
-              feature rather than one slice of it.
+              Product teams and open source, with a bias toward owning the whole feature rather than
+              one slice of it.
             </p>
           </div>
         </div>
@@ -73,10 +75,12 @@ export function ExperienceView() {
       <section className="py-[var(--section-space)]">
         <div className="mb-[22px] flex flex-col items-start justify-between gap-2.5 min-[661px]:flex-row min-[661px]:items-end min-[661px]:gap-6">
           <div>
-            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">Open source</h2>
+            <h2 className="text-[clamp(1.45rem,2.6vw,1.95rem)] font-semibold leading-[1.15] -tracking-[0.03em]">
+              Open source
+            </h2>
             <p className="mt-2 max-w-[60ch] text-[0.95rem] leading-[1.65] text-muted">
-              I maintain NitroBrain and its projects. Most began as tools I wanted
-              for myself, then became useful to other people.
+              I maintain NitroBrain and its projects. Most began as tools I wanted for myself, then
+              became useful to other people.
             </p>
           </div>
         </div>
@@ -107,10 +111,12 @@ export function ExperienceView() {
       <section className="py-[var(--section-space)]">
         <div className="flex flex-col items-start justify-between gap-8 border-t border-line pt-9 min-[761px]:flex-row min-[761px]:items-center">
           <div>
-            <h2 className="text-[clamp(1.35rem,2.4vw,1.75rem)] font-semibold -tracking-[0.03em]">What&apos;s next</h2>
+            <h2 className="text-[clamp(1.35rem,2.4vw,1.75rem)] font-semibold -tracking-[0.03em]">
+              What&apos;s next
+            </h2>
             <p className="mt-2 max-w-[56ch] text-[14px] leading-[1.65] text-muted">
-              I&apos;m looking for a team where I can own meaningful product work
-              and keep building tools along the way.
+              I&apos;m looking for a team where I can own meaningful product work and keep building
+              tools along the way.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3.5">

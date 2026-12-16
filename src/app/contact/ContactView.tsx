@@ -1,14 +1,6 @@
 "use client";
 
-import {
-  Accordion,
-  Badge,
-  Button,
-  Divider,
-  KeyValueList,
-  Panel,
-  StatusDot,
-} from "@nitrobrain/ui";
+import { Accordion, Badge, Button, Divider, KeyValueList, Panel, StatusDot } from "@nitrobrain/ui";
 
 import { useState } from "react";
 import { ContactForm } from "@/components/ContactForm";
@@ -46,10 +38,7 @@ export function ContactView() {
           <Badge variant="success" size="md">
             {profile.availability}
           </Badge>
-          <StatusDot
-            variant="online"
-            label="Replies within one business day"
-          />
+          <StatusDot variant="online" label="Replies within one business day" />
         </div>
       </PageIntro>
 
@@ -70,12 +59,7 @@ export function ContactView() {
                   {profile.email}
                 </a>
                 <div className="flex flex-wrap items-center gap-2">
-                  <Button
-                    size="sm"
-                    variant="secondary"
-                    appearance="outlined"
-                    onClick={copyEmail}
-                  >
+                  <Button size="sm" variant="secondary" appearance="outlined" onClick={copyEmail}>
                     {copied ? (
                       <Check fontSize={14} aria-hidden="true" />
                     ) : (
@@ -125,8 +109,8 @@ export function ContactView() {
               Frequently asked
             </h2>
             <p className="mt-2 max-w-[46ch] text-[0.95rem] leading-[1.65] text-muted">
-              A few answers that might save us both an email. If your question
-              isn&apos;t here, just ask.
+              A few answers that might save us both an email. If your question isn&apos;t here, just
+              ask.
             </p>
 
             <Panel
@@ -134,12 +118,7 @@ export function ContactView() {
               title="Still have a question?"
               description="Send it over and I'll reply personally."
             >
-              <Button
-                size="sm"
-                variant="secondary"
-                appearance="outlined"
-                onClick={openEmail}
-              >
+              <Button size="sm" variant="secondary" appearance="outlined" onClick={openEmail}>
                 Email me
                 <ArrowUpRight fontSize={10} aria-hidden="true" />
               </Button>

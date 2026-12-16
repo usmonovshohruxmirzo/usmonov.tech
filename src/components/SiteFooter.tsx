@@ -11,11 +11,11 @@ export function SiteFooter() {
   const featured = projects.filter((project) => project.featured);
 
   return (
-    <div className="mx-auto mt-[clamp(3rem,6vw,4.5rem)] w-full max-w-shell pb-6 px-[var(--gutter)]">
+    <div className="mx-auto mt-[clamp(3rem,6vw,4.5rem)] w-full max-w-shell px-[var(--gutter)] pb-6">
       <Footer
         brand={<span className="text-[15px] font-semibold -tracking-[0.02em]">{profile.name}</span>}
         description="Full-stack software engineer building web, mobile, desktop and systems software. Maintainer of NitroBrain and the Nitro open-source family."
-        status={{ label: "Available for select work", variant: "success" }}
+        status={{ label: profile.availability, variant: "success" }}
         sections={[
           {
             title: "Pages",
