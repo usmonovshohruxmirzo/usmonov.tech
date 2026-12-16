@@ -20,6 +20,8 @@ export const profile = {
   leetcode: "https://leetcode.com/u/usmonovshohruxmirzo",
   gitlab: "https://gitlab.com/usmonovshohruxmirzo",
   available: true,
+  availability: "Open to full-time roles & select freelance work",
+  availabilityShort: "Open to full-time & contract work",
   bio: [
     "I'm Shohruhmirzo - a software engineer from Navoiy, Uzbekistan. Programming is a huge part of my life. I genuinely love building software, exploring how things work under the hood, and turning ideas into things people can actually use.",
     "My journey started in 2021 as a front-end engineer at IT PARK Uzbekistan, followed by experience at EPAM Systems. Today, I'm deeply passionate about open source, maintaining NitroBrain and building an ecosystem of developer tools, including NitroUI, NitroVim, NitroOS, NitroShell and NitroBrain Labs. I love creating things from scratch, sharing them with the community, and building software that solves real problems.",
