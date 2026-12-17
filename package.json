@@ -12,7 +12,7 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@nitrobrain/ui": "^2.3.0",
+    "@nitrobrain/ui": "^2.3.1",
     "iconoir-react": "^7.12.2",
     "next": "^16.5.1",
     "react": "^19.0.0",
