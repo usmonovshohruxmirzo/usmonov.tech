@@ -1,5 +1,10 @@
 export type ProjectCategory = "oss" | "web" | "desktop" | "systems" | "mobile";
 
+export type ProjectImage = {
+  src: string;
+  alt: string;
+};
+
 export type Project = {
   slug: string;
   name: string;
@@ -12,6 +17,7 @@ export type Project = {
   org?: string;
   featured?: boolean;
   year: string;
+  images?: ProjectImage[];
 };
 
 export const projectCategories: {
@@ -40,6 +46,13 @@ export const projects: Project[] = [
     org: "NitroUI",
     featured: true,
     year: "2024 - now",
+    images: [
+      {
+        src: "/projects/nitroui/overview.png",
+        alt: "NitroUI landing page with the install command",
+      },
+      { src: "/projects/nitroui/docs.png", alt: "NitroUI component documentation" },
+    ],
   },
   {
     slug: "nitroos",
@@ -54,6 +67,10 @@ export const projects: Project[] = [
     org: "Nitro-OS",
     featured: true,
     year: "2025 - now",
+    images: [
+      { src: "/projects/nitroos/home.png", alt: "Nitro OS landing page" },
+      { src: "/projects/nitroos/docs.png", alt: "Nitro OS documentation" },
+    ],
   },
   {
     slug: "nitrohypr",
@@ -66,6 +83,7 @@ export const projects: Project[] = [
     href: "https://github.com/Nitro-OS/NitroHypr",
     org: "Nitro-OS",
     year: "2026 - now",
+    images: [{ src: "/projects/nitrohypr/repository.png", alt: "NitroHypr repository overview" }],
   },
   {
     slug: "nitropkg",
@@ -90,6 +108,7 @@ export const projects: Project[] = [
     href: "https://github.com/Nitro-OS/NitroSDDM",
     org: "Nitro-OS",
     year: "2026 - now",
+    images: [{ src: "/projects/nitrosddm/repository.png", alt: "NitroSDDM repository overview" }],
   },
   {
     slug: "nitrohttp",
@@ -103,6 +122,7 @@ export const projects: Project[] = [
     org: "NitroBrain",
     featured: true,
     year: "2024 - now",
+    images: [{ src: "/projects/nitrohttp/repository.png", alt: "NitroHttp repository overview" }],
   },
   {
     slug: "nitrobrainlabs",
@@ -115,6 +135,9 @@ export const projects: Project[] = [
     href: "https://github.com/NitroBrainLabs",
     org: "NitroBrainLabs",
     year: "2025 - now",
+    images: [
+      { src: "/projects/nitrobrainlabs/dashboard.png", alt: "NitroBrain Labs GitHub organization" },
+    ],
   },
   {
     slug: "nitrovim",
@@ -128,6 +151,7 @@ export const projects: Project[] = [
     demo: "https://nitrovim.github.io/",
     org: "NitroVim",
     year: "2024 - now",
+    images: [{ src: "/projects/nitrovim/editor.png", alt: "NitroVim landing page" }],
   },
   {
     slug: "foldergen-nvim",
