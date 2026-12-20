@@ -83,7 +83,11 @@ export const projects: Project[] = [
     href: "https://github.com/Nitro-OS/NitroHypr",
     org: "Nitro-OS",
     year: "2026 - now",
-    images: [{ src: "/projects/nitrohypr/repository.png", alt: "NitroHypr repository overview" }],
+    images: [
+      { src: "/projects/nitrohypr/img1.png", alt: "NitroHypr repository overview" },
+      { src: "/projects/nitrohypr/img2.png", alt: "NitroHypr repository overview" },
+      { src: "/projects/nitrohypr/img3.png", alt: "NitroHypr repository overview" },
+    ],
   },
   {
     slug: "nitropkg",
