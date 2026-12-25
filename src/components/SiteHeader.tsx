@@ -94,7 +94,7 @@ export function SiteHeader() {
       />
 
       <div className="md:hidden fixed top-5 right-5 z-40">
-        <ThemeToggle size="md" themes={["white", "dark"]} />
+        <ThemeToggle size="sm" themes={["white", "dark"]} />
       </div>
     </>
   );
