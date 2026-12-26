@@ -1,13 +1,10 @@
-"use client";
-
 import { Badge, Card } from "@nitrobrain/ui";
-import { ArrowUp, Code, Cpu, Computer, SmartphoneDevice, Www } from "iconoir-react";
+import { ArrowUpRight, Code, Cpu, Computer, Github, SmartphoneDevice, Www } from "iconoir-react";
+import Link from "next/link";
+import { ButtonLink } from "@/components/ButtonLink";
 import type { Project, ProjectCategory } from "@/data/projects";
 
-const categoryMeta: Record<
-  ProjectCategory,
-  { label: string; icon: React.ReactNode }
-> = {
+const categoryMeta: Record<ProjectCategory, { label: string; icon: React.ReactNode }> = {
   oss: { label: "Open source", icon: <Code fontSize={18} aria-hidden="true" /> },
   web: { label: "Web", icon: <Www fontSize={18} aria-hidden="true" /> },
   desktop: { label: "Desktop", icon: <Computer fontSize={18} aria-hidden="true" /> },
@@ -21,18 +18,37 @@ const categoryMeta: Record<
 export function ProjectCard({ project }: { project: Project }) {
   const meta = categoryMeta[project.category];
 
-  const openProject = () => {
-    window.open(project.href, "_blank", "noopener,noreferrer");
-  };
-
   return (
     <Card
       eyebrow={meta.label}
       icon={meta.icon}
       title={project.name}
       description={project.description}
-      buttonLabel="View on GitHub"
-      onButtonClick={openProject}
+      href={`/projects/${project.slug}`}
+      linkComponent={Link}
+      linkLabel={`View ${project.name} project`}
+      className="h-full"
+      actions={
+        <>
+          {project.demo ? (
+            <ButtonLink href={project.demo} external size="sm" variant="white">
+              Live
+              <ArrowUpRight aria-hidden="true" />
+            </ButtonLink>
+          ) : null}
+          <ButtonLink
+            href={project.href}
+            external
+            size="sm"
+            variant="white"
+            appearance="outlined"
+            aria-label={`${project.name} on GitHub`}
+          >
+            <Github aria-hidden="true" />
+            GitHub
+          </ButtonLink>
+        </>
+      }
     >
       <div className="flex flex-wrap gap-1.5">
         {project.tech.slice(0, 4).map((tech) => (
@@ -46,17 +62,6 @@ export function ProjectCard({ project }: { project: Project }) {
           </Badge>
         ) : null}
       </div>
-      {project.demo ? (
-        <a
-          className="mt-2.5 inline-flex items-center gap-[5px] text-[13px] font-medium text-soft underline-offset-3 transition-colors hover:text-foreground hover:underline"
-          href={project.demo}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Live demo
-          <ArrowUp fontSize={13} aria-hidden="true" />
-        </a>
-      ) : null}
     </Card>
   );
 }
