@@ -1,7 +1,5 @@
 # usmonov.tech
 
-Personal portfolio of **Shohruhmirzo Usmonov** - full-stack software engineer.
-
 Built with Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS and the [`@nitrobrain/ui`](https://www.npmjs.com/package/@nitrobrain/ui) design system.
 
 ## Pages
