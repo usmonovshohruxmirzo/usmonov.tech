@@ -24,13 +24,13 @@ export const projectCategories: {
   id: "all" | ProjectCategory;
   label: string;
 }[] = [
-    { id: "all", label: "All work" },
-    { id: "oss", label: "Open source" },
-    { id: "web", label: "Web" },
-    { id: "desktop", label: "Desktop" },
-    { id: "systems", label: "Systems" },
-    { id: "mobile", label: "Mobile" },
-  ];
+  { id: "all", label: "All work" },
+  { id: "oss", label: "Open source" },
+  { id: "web", label: "Web" },
+  { id: "desktop", label: "Desktop" },
+  { id: "systems", label: "Systems" },
+  { id: "mobile", label: "Mobile" },
+];
 
 export const projects: Project[] = [
   {
