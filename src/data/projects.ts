@@ -24,13 +24,13 @@ export const projectCategories: {
   id: "all" | ProjectCategory;
   label: string;
 }[] = [
-  { id: "all", label: "All work" },
-  { id: "oss", label: "Open source" },
-  { id: "web", label: "Web" },
-  { id: "desktop", label: "Desktop" },
-  { id: "systems", label: "Systems" },
-  { id: "mobile", label: "Mobile" },
-];
+    { id: "all", label: "All work" },
+    { id: "oss", label: "Open source" },
+    { id: "web", label: "Web" },
+    { id: "desktop", label: "Desktop" },
+    { id: "systems", label: "Systems" },
+    { id: "mobile", label: "Mobile" },
+  ];
 
 export const projects: Project[] = [
   {
@@ -68,8 +68,9 @@ export const projects: Project[] = [
     featured: true,
     year: "2025 - now",
     images: [
-      { src: "/projects/nitroos/home.png", alt: "Nitro OS landing page" },
-      { src: "/projects/nitroos/docs.png", alt: "Nitro OS documentation" },
+      { src: "/projects/nitroostrohypr/img1.png", alt: "NitroOS with terminal" },
+      { src: "/projects/nitroos/img2.png", alt: "NitroOS with multiple windows" },
+      { src: "/projects/nitroos/img3.png", alt: "NitroOS apps menu" },
     ],
   },
   {
