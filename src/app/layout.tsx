@@ -5,6 +5,7 @@ import "./globals.css";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { profile } from "@/data/profile";
+import { socials } from "@/data/socials";
 import Link from "next/link";
 import { IconoirProvider } from "iconoir-react";
 
@@ -36,6 +37,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: profile.name, url: profile.website }],
   creator: profile.name,
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -44,14 +48,12 @@ export const metadata: Metadata = {
     title: `${profile.name} - Full-Stack Software Engineer`,
     description:
       "Polyglot engineer crafting web, mobile, desktop and systems software. Maintainer of NitroBrain, NitroUI, NitroVim and NitroOS.",
-    images: [{ url: profile.avatar, width: 460, height: 460, alt: profile.name }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     creator: "@usmonov_dev",
     title: `${profile.name} - Full-Stack Software Engineer`,
-    description:
-      "Polyglot engineer crafting web, mobile, desktop and systems software.",
+    description: "Polyglot engineer crafting web, mobile, desktop and systems software.",
   },
   icons: {
     icon: "/favicon.ico",
@@ -63,20 +65,46 @@ export const viewport: Viewport = {
   colorScheme: "dark light",
 };
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  url: profile.website,
+  image: profile.avatar,
+  jobTitle: profile.role,
+  email: `mailto:${profile.email}`,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Navoiy",
+    addressCountry: "UZ",
+  },
+  sameAs: socials.map((social) => social.href),
+  knowsAbout: [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "C#",
+    "Rust",
+    "Lua",
+    "Python",
+    "Developer tooling",
+    "Design systems",
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      data-theme="dark"
-      data-corners="apple"
-      suppressHydrationWarning
-    >
+    <html lang="en" data-theme="dark" data-corners="apple" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
       </head>
       <body className={`${geistSans.variable} flex min-h-dvh flex-col`}>
         <IconoirProvider iconProps={{ strokeWidth: 1.5 }}>
