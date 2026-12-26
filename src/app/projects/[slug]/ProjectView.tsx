@@ -39,7 +39,6 @@ export function ProjectView({ project, category, related }: ProjectViewProps) {
             <ArrowUpRight aria-hidden="true" />
           </ButtonLink>
         ) : null}
-
       </PageIntro>
 
       {project.images?.length != 0 && project.images?.length ? (
@@ -86,10 +85,7 @@ export function ProjectView({ project, category, related }: ProjectViewProps) {
           </div>
         </div>
 
-        <Panel
-          title="Project details"
-          description="Repository and release information."
-        >
+        <Panel title="Project details" description="Repository and release information.">
           <KeyValueList
             items={[
               { key: "Category", value: category },
@@ -98,7 +94,13 @@ export function ProjectView({ project, category, related }: ProjectViewProps) {
               {
                 key: "Source",
                 value: (
-                  <ButtonLink href={project.href} external size="sm" variant="primary" appearance="outlined">
+                  <ButtonLink
+                    href={project.href}
+                    external
+                    size="sm"
+                    variant="primary"
+                    appearance="outlined"
+                  >
                     <Github aria-hidden="true" />
                     GitHub
                   </ButtonLink>
@@ -106,15 +108,15 @@ export function ProjectView({ project, category, related }: ProjectViewProps) {
               },
               ...(project.demo
                 ? [
-                  {
-                    key: "Live",
-                    value: (
-                      <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                        Visit site
-                      </a>
-                    ),
-                  },
-                ]
+                    {
+                      key: "Live",
+                      value: (
+                        <a href={project.demo} target="_blank" rel="noopener noreferrer">
+                          Visit site
+                        </a>
+                      ),
+                    },
+                  ]
                 : []),
             ]}
           />
