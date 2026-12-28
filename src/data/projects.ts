@@ -68,7 +68,7 @@ export const projects: Project[] = [
     featured: true,
     year: "2025 - now",
     images: [
-      { src: "/projects/nitroostrohypr/img1.png", alt: "NitroOS with terminal" },
+      { src: "/projects/nitroos/img1.png", alt: "NitroOS with terminal" },
       { src: "/projects/nitroos/img2.png", alt: "NitroOS with multiple windows" },
       { src: "/projects/nitroos/img3.png", alt: "NitroOS apps menu" },
     ],
